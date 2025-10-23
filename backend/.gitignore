@@ -129,3 +129,14 @@ dist
 build
 .strapi-updater.json
 .strapi-cloud.json
+
+
+
+../.idea/**
+../.idea
+.vscode/
+# Fichiers et dossiers IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr

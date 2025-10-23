@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <!-- MÉTADONNÉES DE BASE -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- INFORMATIONS SEO -->
+    <title>CineVerse — L’univers du cinéma à portée d’écran</title>
+    <meta name="description"
+        content="Découvrez CineVerse, la plateforme qui vous plonge dans l’univers du cinéma : films, acteurs, réalisateurs et histoires de tournage.">
+    <meta name="keywords" content="cinéma, films, acteurs, réalisateurs, CineVerse, catalogue cinéma, bandes-annonces">
+    <meta name="author" content="Équipe CineVerse · Simplon">
+
+    <!-- RÉSEAUX SOCIAUX (Open Graph) -->
+    <meta property="og:title" content="CineVerse — L’univers du cinéma à portée d’écran">
+    <meta property="og:description" content="Explorez le monde du cinéma à travers une expérience immersive.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://cineverse.example.com/">
+    <meta property="og:image" content="./src/assets/CineVerse.png">
+
+    <!-- TWITTER CARD -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CineVerse — L’univers du cinéma à portée d’écran">
+    <meta name="twitter:description" content="Explorez le monde du cinéma à travers une expérience immersive.">
+    <meta name="twitter:image" content="./src/assets/CineVerse.png">
+
+    <!-- FAVICON  -->
+    <link rel="icon" type="image/jpeg" href="./src/assets/favicon.jpg">
+
+    <!-- POLICES GOOGLE -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Roboto:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Icônes Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- FEUILLES DE STYLE -->
+    <link rel="stylesheet" href="./src/styles/film.css">
+    <link rel="stylesheet" href="./src/styles/styles.css">
+    <link rel="stylesheet" href="./src/styles/header.css">
+    <link rel="stylesheet" href="./src/styles/footer.css">
+
+
+    <!--  BALISES ACCESSIBILITÉ & LANGUE -->
+    <meta name="theme-color" content="#0C0C0C">
+    <!-- Projet étudiant - no index no follow -->
+    <meta name="robots" content="noindex, nofollow">
+</head>
+
+<body>
+    <!-- ===== HEADER ===== -->
+    <header class="header"></header>
+
+
+
+    <main class="film-detail">
+        <!-- Bloc principal : image + infos -->
+        <section class="film-hero">
+            <div class="film-hero-bg">
+                <img id="film-background" alt="">
+            </div>
+
+            <div class="film-hero-overlay">
+                <div class="film-poster">
+                    <img id="film-poster" alt="">
+                </div>
+
+                <div class="film-meta">
+                    <h1 id="film-title"></h1>
+                    <p id="film-date"></p>
+                    <p id="film-director"></p>
+                    <p id="film-description"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bloc des acteurs -->
+        <section class="film-actors">
+            <h2>Liste des acteurs</h2>
+            <ul id="film-actors" class="actors-list"></ul>
+        </section>
+    </main>
+    <!-- ===== FOOTER ===== -->
+    <footer class="cv-footer">
+    </footer>
+
+    <!-- Script principal -->
+    <script src="./src/scripts/header.js"></script>
+    <script src="./src/scripts/footer.js"></script>
+    <script type="module" src="./src/scripts/ui/film.js"></script>
+</body>
+
+</html>
